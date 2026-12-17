@@ -1,0 +1,36 @@
+# Compiled Java files
+*.class
+
+# Build directories
+out/
+build/
+target/
+
+# Gradle
+.gradle/
+.gradle/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Eclipse
+.classpath
+.project
+.settings/
+
+# VS Code
+.vscode/
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+*.temp
+*~
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
