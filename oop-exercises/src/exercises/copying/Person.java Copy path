@@ -1,0 +1,37 @@
+
+package exercises.copying;
+
+public class Person {
+    private String name;
+    private City city;
+
+    public Person(String name, City city) {
+        this.name = name;
+        this.city = city;
+    }
+
+    public String getName() {
+        return name;
+    }
+
+    public void setName(String name) {
+        this.name = name;
+    }
+
+    public City getCity() {
+        return city;
+    }
+
+    public Person shallowCopy() {
+        return new Person(name, city);
+    }
+
+    public Person deepCopy() {
+        return new Person(name, city.copy());
+    }
+
+    @Override
+    public String toString() {
+        return name + " from " + city;
+    }
+}
